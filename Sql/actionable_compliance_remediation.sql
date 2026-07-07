@@ -1,0 +1,15 @@
+create table if not exists actionable_compliance_remediation(
+remediation_id bigint not null,
+violation_id bigint null,
+remediation_plan_name varchar(255) null,
+remediation_action varchar(255) null,
+assigned_to varchar(255) null,
+assigned_date varchar(255) null,
+target_completion_date varchar(255) null,
+actual_completion_date varchar(255) null,
+remediation_priority varchar(255) null,
+remediation_owner varchar(255) null,
+verification_required varchar(255) null,
+verified_by varchar(255) null,
+verification_date varchar(255) null,
+constraint actionable_compliance_remediation_pk primary key(remediation_id));

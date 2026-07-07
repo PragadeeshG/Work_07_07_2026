@@ -1,0 +1,15 @@
+create table if not exists actionable_compliance_audit_trail(
+audit_trail_id bigint not null,
+entity_id varchar(255) null,
+entity_type varchar(255) null,
+action_performed varchar(255) null,
+previous_value varchar(255) null,
+current_value varchar(255) null,
+performed_by varchar(255) null,
+performed_date varchar(255) null,
+approval_reference varchar(255) null,
+ip_address varchar(255) null,
+session_id varchar(255) null,
+change_reason varchar(255) null,
+status varchar(255) null,
+constraint actionable_compliance_audit_trail_pk primary key(audit_trail_id));
